@@ -11,13 +11,13 @@ Paste one of these lines into any Claude session.
 To write something new:
 
 ```
-Read PIPELINE.md in <repo path or GitHub URL> and follow it for everything you write in this session.
+Read PIPELINE.md in https://github.com/kkaarthiek/declaudify and follow it for everything you write in this session.
 ```
 
 To clean up text you already have:
 
 ```
-Read PIPELINE.md in <repo path or GitHub URL>. Rewrite the text below so it passes every rule. Keep the meaning the same.
+Read PIPELINE.md in https://github.com/kkaarthiek/declaudify. Rewrite the text below so it passes every rule. Keep the meaning the same.
 ```
 
 To get the rule report as well, add this at the end: "Show the final check table."
