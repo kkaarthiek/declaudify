@@ -7,7 +7,8 @@ The steps run in order, and none of them may be skipped.
 ## Step 1. Detect the type
 
 Read `profiles/_detect.md` and pick exactly one profile.
-Tell the user your choice in one short line, such as "Profile: explainer."
+Then read `rules/07-formality.md` and pick the formality level from the reader and the situation.
+Tell the user both choices in one short line, such as "Profile: email. Level: formal, because the reader is a professor."
 If the user corrects you, switch profiles and start again from step 2.
 
 ## Step 2. Load the rules
@@ -38,7 +39,8 @@ Do not try to check everything in one read, because that is how errors slip thro
 3. Word pass. Compare the text against the banned word list.
 4. Term pass. Compare every technical term against your glossary.
 5. AI tell pass. Look for each pattern in `rules/06-ai-tells.md`.
-6. Flow pass. Read the text from start to end and check the links between sentences and paragraphs.
+6. Formality pass. Check the greeting, the sign-off, the requests, and the contractions against the level you picked.
+7. Flow pass. Read the text from start to end and check the links between sentences and paragraphs.
 
 If you can start subagents, you may give each pass to its own checker agent.
 Give each checker the draft, the glossary, and only its own rule file.

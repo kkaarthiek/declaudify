@@ -15,7 +15,8 @@ Every row needs evidence. Do not write "pass" without it.
 | 4.4 | Acronyms defined | pass or fail | acronyms checked |
 | 5 | Flow | pass or fail | weak links fixed |
 | 6 | AI tells | pass or fail | section numbers matched |
-| 7 | Meaning kept | pass or fail | facts checked |
+| 7 | Formality fits the reader | pass or fail | level, greeting, sign-off, contractions found |
+| Step 7 | Meaning kept | pass or fail | facts checked |
 
 Profile used: (name)
 Fix rounds: (1 to 3)

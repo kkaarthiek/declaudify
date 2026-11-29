@@ -33,6 +33,7 @@ To get the rule report as well, add this at the end: "Show the final check table
 | `rules/04-term-lock.md` | Pick one name for each technical term and keep it. |
 | `rules/05-flow.md` | Sentences and paragraphs must connect. |
 | `rules/06-ai-tells.md` | Patterns that make text sound machine written. |
+| `rules/07-formality.md` | How formal to be, based on the reader and the situation. |
 | `profiles/_detect.md` | How Claude decides what kind of text it is writing. |
 | `profiles/*.md` | Extra rules for each kind of text. |
 | `checklists/final-check.md` | The pass or fail table Claude fills in before it answers. |

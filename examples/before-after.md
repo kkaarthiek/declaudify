@@ -35,7 +35,25 @@ After:
 
 > We cut hallucinations in our LLM by 30% without new training data. The change was in decoding. We lowered the temperature on factual questions and kept it high for open-ended ones. The model got both more accurate and less dull.
 
-## Email
+## Email to a professor (formal level)
+
+Before:
+
+> Hey Prof! Hope you're doing great! I'm super interested in your work on interpretability and was wondering if you've got any openings. Let me know, thanks!
+
+After:
+
+> Dear Professor Rao,
+>
+> My name is Arjun Mehta, and I am a final-year B.Tech student in computer science at [University]. I read your 2025 paper on sparse autoencoders and would like to work on a related problem. I have attached a two-page summary of my project on feature steering in small language models. Could you please tell me whether you are taking research interns this summer? I would be happy to share my code and results.
+>
+> Thank you for your time.
+>
+> Best regards,
+> Arjun Mehta
+> [University], [Phone]
+
+## Email to a colleague (polite level)
 
 Before:
 

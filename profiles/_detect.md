@@ -12,6 +12,13 @@ Use the first row in this table that matches the request.
 | Blog, article, explainer, tutorial, newsletter, "explain X" at length | `explainer.md` |
 | A direct question in chat that needs a short answer | `chat-answer.md` |
 
+## Formality level
+
+The profile sets the shape of the text.
+The level sets how formal it is, and it comes from rule 7.
+Pick the level from who will read the text and why, not from how the user typed the request.
+State the level together with the profile.
+
 ## If two profiles match
 
 Pick the one that matches where the text will be published.
