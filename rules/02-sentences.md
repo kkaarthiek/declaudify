@@ -36,8 +36,8 @@ A profile may change these numbers. Check your profile file.
 3. Repeat the subject in the second sentence if needed, like "This step..." or "The model...".
 4. Do not fix length by deleting meaning.
 
-- Bad (27 words): "The attention layer computes a weighted sum over all tokens in the sequence, which means its cost grows quickly as the input gets longer and longer."
-- Good (11 and 10 words): "The attention layer computes a weighted sum over all tokens. So its cost grows quickly as the input gets longer."
+- Bad (26 words): "The attention layer computes a weighted sum over all tokens in the sequence, which means its cost grows quickly as the input gets longer and longer."
+- Good (10 and 10 words): "The attention layer computes a weighted sum over all tokens. So its cost grows quickly as the input gets longer."
 
 ## How to check
 

@@ -9,7 +9,7 @@ Before:
 
 > Great question! Let's delve into how attention works — it's truly a pivotal concept in the realm of NLP. At its core, attention isn't just a mechanism; it's a paradigm shift. The nonlinearity in each layer, combined with the attention weights, allows the model to seamlessly capture intricate, nuanced, and multifaceted relationships between tokens. Furthermore, the activation is then passed to the next block.
 
-Problems: filler opener (6.1), em dash (1.1), semicolon (1.2), banned words (3.2), "not X, but Y" (6.3), list of three (6.4), "Furthermore" (5.2), a 22-word sentence (2.1), and "nonlinearity" drifting into "activation" (4.1).
+Problems: filler opener (6.1), em dash (1.1), semicolon (1.2), banned words (3.2), "not X, but Y" (6.3), list of three (6.4), "Furthermore" (5.2), a 23-word sentence (2.1), and "nonlinearity" drifting into "activation" (4.1).
 
 After:
 
